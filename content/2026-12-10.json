@@ -1,0 +1,43 @@
+{
+ "date": "2026-12-10",
+ "title": "Daily Hob vom Donnerstag, 10.12.",
+ "headline": "Wie viel steckt in einem Byte?",
+ "teaser": "3 Catches: Cloudflares CLI cf 1.0, eine Milliarde offener Verbindungen auf einem Laptop und Niantic Spatials Rekonstruktionsmodell Vega.",
+ "intro": "Wie viel Arbeit passt in ein Kommando, wie viel Zustand in ein paar Bytes, wie viel Raum in eine Minute Video? Heute drei Funde, die jeweils an einer Grenze rütteln, und jeweils mit Zahlen, die vom Autor oder Hersteller stammen und die wir einordnen statt nachmessen.",
+ "hero": "hero.jpg",
+ "heroAlt": "Eine Reihe gestapelter Würfel schrumpft zu einem dichten Punktraster, ein dünner Draht verbindet sie mit einem kleinen Terminalfenster und einem durchscheinenden Geländeblock, auf hellem Papier mit Gelb und Mint.",
+ "heroCaption": "Illustration: KI-generiert für Daily Hob",
+ "notes": "Stand: 10. Dezember 2026, 07:23 Uhr Berlin. Drei recherchierte Catches. Alle Texte vollständig gelesen; keine eigene Installation, Messung oder Ausführung. Zahlen sind Angaben der Autoren beziehungsweise Hersteller. Keine Fremdbilder übernommen.",
+ "sections": [
+  {
+   "category": "Dev-Tools · Cloud",
+   "short": "Cloudflare cf 1.0",
+   "title": "Cloudflare macht cf 1.0 zum Standard-CLI. Eine Konfigurationsdatei in TypeScript ersetzt wrangler.jsonc.",
+   "body": "Cloudflare hat am 8. Dezember in seinem Changelog die Version 1.0 von cf als allgemein verfügbar angekündigt. Das Kommandozeilenwerkzeug soll der empfohlene Standard für alle Cloudflare-Projekte sein, neue wie bestehende. Laut Ankündigung sind es mehr als 2.900 Befehle, die aus dem API-Schema der Plattform erzeugt werden. Jeder API-Befehl schreibt strukturiertes JSON auf die Standardausgabe und Eingabeaufforderungen sowie Fortschritt auf die Fehlerausgabe, und jeder unterstützt --dry-run als Vorschau. Heute taucht der Beitrag auf der Hacker-News-Startseite auf. Wir haben die komplette Changelog-Seite gelesen, aber cf nicht installiert oder ausgeführt.",
+   "takeaway": "Der konkrete Gewinn für Leute mit Workers-Projekten ist die Konfiguration. Statt wrangler.jsonc oder wrangler.toml liegt eine cloudflare.config.ts im Repo: mit Typprüfung, echten Imports, Hilfsfunktionen und einem mode-Parameter statt doppelter env-Blöcke. Mit cf migrate soll sich eine bestehende Wrangler-Konfiguration umwandeln lassen, vorher mit --dry-run ansehen. cf build schreibt ein Build-Artefakt, das cf deploy mit --prebuilt ohne neuen Build ausliefert, praktisch für CI. Der Changelog nennt auch Vorsichtsregeln: cf deploy fragt nach, bevor es eine aktive Traffic-Aufteilung durch einen 100-Prozent-Rollout ersetzt, und ein abweichendes CLOUDFLARE_ACCOUNT_ID bricht ab, bevor eine Anfrage rausgeht. Wer von einem Release Candidate kommt, muss Umbenennungen beachten, und Node sowie Wrangler brauchen Mindestversionen. Die Zahlen zur Geschwindigkeit der Vite- und Rolldown-Anbindung sind Herstellerangaben aus der Ankündigung. Wir haben weder migriert noch gebaut noch deployed. Das ist ein Herstellertext zu einer eigenen Plattform; ob die Migration in deinem Projekt glatt läuft, zeigt erst cf migrate --dry-run.",
+   "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+   "cta": "Changelog lesen und cf migrate --dry-run im eigenen Projekt probieren",
+   "source": "Cloudflare Changelog, Cloudflare CLI (cf) 1.0 is now generally available, 08.12.2026, vollständig gelesen. HN-Startseite am 10.12. als Anlass. Herstellerangaben, keine eigene Installation, Migration, Messung oder Sicherheitsprüfung; keine Bilder übernommen."
+  },
+  {
+   "category": "Wildcard · Systeme",
+   "short": "Eine Milliarde Verbindungen",
+   "title": "Eine Milliarde offener TCP-Verbindungen auf einem Laptop: 13,4 Bytes pro Verbindung, ohne Kernel-Stack, ohne TLS.",
+   "body": "Kyle Cascade fragt in seinem Beitrag vom 28. November, wie schwer es wäre, eine Milliarde Verbindungen gleichzeitig offen zu halten, etwa für Wetterwarnungen per Server-Sent Events. Ein normaler Linux-Kernel braucht nach seiner Messung rund 4 KB pro Leerlauf-Verbindung, für eine Milliarde also etwa 4 TB. Sein Server umgeht den Kernel-Stack und merkt sich pro Verbindung nur 101 Bit: eine gepackte Client-Adresse, zwei Sequenznummern, einen County-Code und einen Alterszähler. Die Adresse wird mit einem umkehrbaren, geschlüsselten Mischverfahren durchgewürfelt, und die Position in der Hash-Tabelle verrät schon die oberen Bits. Es gibt keine Timer pro Verbindung, und der Verbindungsaufbau läuft über SYN-Cookies ohne gespeicherten Zustand. Der Beitrag ist zwölf Tage alt und steht heute auf Hacker News. Wir haben den vollständigen Text gelesen, nichts nachgebaut oder gemessen.",
+   "takeaway": "Die Zahlen sind beeindruckend, aber sie gehören dem Autor. In der Simulation auf localhost hielt der Server nach seinen Angaben eine Milliarde Verbindungen mit 12,51 GiB Speicher und 13,4 Bytes pro Verbindung, gefüllt in 62 Minuten. Im Test über eine echte Gigabit-Leitung kamen 1,018 Milliarden Verbindungen zustande, das Füllen dauerte gut drei Stunden, nach 17 Stunden waren fast alle noch da. Wichtig sind die Grenzen, die der Autor selbst nennt: Die Clients sind vereinfachte Platzhalter mit gefälschten Absenderadressen, der Server nutzt einen einfachen Raw-Socket und läuft auf einem Thread, es gibt kein TLS, jede Nachricht passt in ein Paket mit 536 Byte, und nur IPv4. Verschlüsselung würde den Speicher sprengen. Der Autor schreibt auch, er wisse nicht, ob das im echten Betrieb anwendbar ist. Es ist also keine Produktionslösung, sondern eine lehrreiche Rechnung darüber, was ein TCP-Stack wirklich pro Verbindung braucht.",
+   "url": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
+   "cta": "Die Speicherrechnung und die genannten Grenzen im Original lesen",
+   "source": "Kyle Cascade, Solving the 1 Billion Concurrent Connections (C1B) Problem On My Laptop, 28.11.2026, vollständig gelesen. HN am 10.12. als Anlass. Alle Messwerte vom Autor, keine eigene Prüfung, Quellcode und Grafiken nicht geprüft oder übernommen."
+  },
+  {
+   "category": "KI · Computer Vision",
+   "short": "Vega von Niantic",
+   "title": "Niantic Spatial stellt Vega vor, ein Modell, das aus Bildern 3D-Szenen rekonstruiert. Die Tempoangaben kommen vom Hersteller.",
+   "body": "Niantic Spatial hat am 8. Dezember Vega vorgestellt, ein Grundlagenmodell für Maschinen, die den physischen Raum verstehen sollen. Es rekonstruiert aus Fotos, Video, Drohnenaufnahmen oder 360-Grad-Material metrische 3D-Szenen als Gaussian Splats samt Mesh und soll Kameras in solchen Karten lokalisieren. Laut Hersteller dauert eine Minute 360-Grad-Video etwa eine Minute, und ein Splat von San Francisco mit 15 Milliarden Gaussians sei an einem Wochenende entstanden. Der Beitrag ist heute auf Hacker News gelistet. Wir haben die Herstellerseite vollständig gelesen, aber das Modell nicht ausprobiert.",
+   "takeaway": "Interessant ist die Aussage, dass die Rechenzeit mit Größe und Detail des Ortes wächst und nicht mit der Zahl der Bilder. Auf öffentlichen Benchmarks mit fünf großen Szenen auf einer RTX PRO 6000 nennt Niantic Spatial für den einmaligen Durchlauf 35 Minuten pro Szene gegen 9:23 Stunden bei Spirula, dem im LPIPS besten Vergleichsverfahren, bei etwas besserem LPIPS-Wert (0,191 gegen 0,205), also besserer wahrgenommener Qualität. Das sind Angaben des Herstellers zu ausgewählten Datensätzen, keine unabhängige Prüfung, und LPIPS ist nur ein Qualitätsmaß unter mehreren. Die Seite nennt auch das Problem: Ein Splat kann überzeugend aussehen, ohne verlässliche Geometrie zu haben, deshalb setzt Vega auf Oberflächen wie Wände, Spiegel und Glas. Zur Verfügbarkeit schreibt der Hersteller: heute nur über individuelle Integrationen, allgemeine Verfügbarkeit ab Januar 2027 geplant, dazu eine Warteliste. Zu Gewichten, Lizenz oder Preisen stand dort nichts, dazu behaupten wir nichts. Es ist eine Ankündigung, kein Test. Wer Roboter, Inspektion oder Simulation baut, sollte nach Zugang und eigenen Benchmarks fragen, bevor er mit den Zahlen plant.",
+   "url": "https://www.nianticspatial.com/blog/vega",
+   "cta": "Ankündigung, Benchmarkangaben und Anwendungsfälle im Original ansehen",
+   "source": "Niantic Spatial, Introducing Vega, 08.12.2026, Seitentext vollständig gelesen. HN-Startseite am 10.12. als Anlass. Alle Zahlen vom Hersteller, keine eigene Prüfung oder Nutzung, Verfügbarkeitsangaben (individuelle Integrationen, GA Januar 2027 geplant) vom Hersteller, keine Lizenz geprüft, keine Bilder übernommen."
+  }
+ ]
+}
