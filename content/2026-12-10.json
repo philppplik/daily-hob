@@ -2,12 +2,12 @@
  "date": "2026-12-10",
  "title": "Daily Hob vom Donnerstag, 10.12.",
  "headline": "Wie viel steckt in einem Byte?",
- "teaser": "3 Catches: Cloudflares CLI cf 1.0, eine Milliarde offener Verbindungen auf einem Laptop und Niantic Spatials Rekonstruktionsmodell Vega.",
- "intro": "Wie viel Arbeit passt in ein Kommando, wie viel Zustand in ein paar Bytes, wie viel Raum in eine Minute Video? Heute drei Funde, die jeweils an einer Grenze rütteln, und jeweils mit Zahlen, die vom Autor oder Hersteller stammen und die wir einordnen statt nachmessen.",
+ "teaser": "4 Catches: Cloudflares CLI cf 1.0, eine Milliarde offener Verbindungen auf einem Laptop, Niantic Spatials Rekonstruktionsmodell Vega und Googles Bildmodell Nano Banana 3.",
+ "intro": "Wie viel Arbeit passt in ein Kommando, wie viel Zustand in ein paar Bytes, wie viel Raum in eine Minute Video? Am Vormittag kommt ein Bildmodell dazu, das einzelne Objekte und Ebenen getrennt bearbeiten soll. Vier Funde, jeweils mit Zahlen oder Versprechen von Autoren und Herstellern, die wir einordnen statt nachmessen.",
  "hero": "hero.jpg",
  "heroAlt": "Eine Reihe gestapelter Würfel schrumpft zu einem dichten Punktraster, ein dünner Draht verbindet sie mit einem kleinen Terminalfenster und einem durchscheinenden Geländeblock, auf hellem Papier mit Gelb und Mint.",
  "heroCaption": "Illustration: KI-generiert für Daily Hob",
- "notes": "Stand: 10. Dezember 2026, 07:23 Uhr Berlin. Drei recherchierte Catches. Alle Texte vollständig gelesen; keine eigene Installation, Messung oder Ausführung. Zahlen sind Angaben der Autoren beziehungsweise Hersteller. Keine Fremdbilder übernommen.",
+ "notes": "Stand: 10. Dezember 2026, 11:32 Uhr Berlin. Vier recherchierte Catches; erste drei unverändert vom Morgen. Alle Texte gelesen; keine eigene Installation, Messung, Bildgenerierung oder Ausführung. Zahlen und Fähigkeiten sind Angaben der Autoren beziehungsweise Hersteller. Keine Fremdbilder übernommen.",
  "sections": [
   {
    "category": "Dev-Tools · Cloud",
@@ -38,6 +38,16 @@
    "url": "https://www.nianticspatial.com/blog/vega",
    "cta": "Ankündigung, Benchmarkangaben und Anwendungsfälle im Original ansehen",
    "source": "Niantic Spatial, Introducing Vega, 08.12.2026, Seitentext vollständig gelesen. HN-Startseite am 10.12. als Anlass. Alle Zahlen vom Hersteller, keine eigene Prüfung oder Nutzung, Verfügbarkeitsangaben (individuelle Integrationen, GA Januar 2027 geplant) vom Hersteller, keine Lizenz geprüft, keine Bilder übernommen."
+  },
+  {
+   "category": "KI · Bildmodelle",
+   "short": "Nano Banana 3",
+   "title": "Google bringt Nano Banana 3: Ein Bildmodell, das Objekte und Ebenen getrennt bearbeiten soll. Das sind Herstellerversprechen.",
+   "body": "Google hat am 8. Dezember Nano Banana 3 vorgestellt, den Nachfolger seines Bildmodells, laut Ankündigung „am präzisesten“ bisher. Neu sein sollen vor allem Bearbeitungsfunktionen: einzelne Objekte per Tippen, Kritzeln oder Beschreibung auswählen und ändern, während der Rest des Bildes unberührt bleibt, ein flaches Bild in Ebenen für Hintergrund, Objekte und Text zerlegen, Farben per Hex-Code und Schriften per Namen steuern sowie transparente Hintergründe. Per API oder in Google Flow gibt es außerdem SVG-Ausgaben mit editierbarem Text. Die Ankündigung ist auf der Hacker-News-Startseite sehr gut platziert. Wir haben den Blogbeitrag gelesen, das Modell aber nicht benutzt und keine Bilder erzeugt.",
+   "takeaway": "Für Designer und Entwickler klingt das nach einem Schritt von „Bild neu würfeln“ zu „Bild schrittweise bearbeiten“. Google verspricht außerdem stabilere Figuren und Produkte über mehrere Szenen, lesbaren und übersetzbaren Text im Bild, mehrere Referenzbilder für einen einheitlichen Stil und 1K- bis 2K-Ausgaben, die sich auf 4K und 8K hochskalieren lassen. Ob die Ebenen- und Auswahlfunktionen im Alltag so sauber arbeiten, wie die Beispielbilder nahelegen, zeigt erst ein eigener Test; dazu haben wir nichts geprüft. Verfügbarkeit und Funktionsumfang unterscheiden sich laut Google je nach Produkt, einige Wege setzen ein bezahltes Abo oder eine bezahlte API-Stufe voraus, und es gilt eine Altersgrenze ab 18 in bestimmten Produkten. Genannt werden Adobe, Figma Weave, Comfy und Unreal Engine als beginnende Integrationen. Erzeugte Bilder tragen laut Google das unsichtbare Wasserzeichen SynthID und C2PA Content Credentials. Dass Wasserzeichen nicht jede Fälschung erkennbar machen, bleibt ein Thema für sich; wir bewerten es hier nicht. Der Beitrag ist ein Produkttext des Herstellers, kein unabhängiger Vergleich.",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+   "cta": "Funktionen, Verfügbarkeit und Einschränkungen im Original ansehen",
+   "source": "Google, Introducing Nano Banana 3, 08.12.2026 (zuletzt aktualisiert 09.12.), vollständig gelesen. HN-Startseite am 10.12. als Anlass. Herstellerangaben, keine eigene Nutzung, Bildprüfung, Qualitäts- oder Wasserzeichentests; keine Bilder übernommen."
   }
  ]
 }
