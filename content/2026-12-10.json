@@ -2,12 +2,12 @@
   "date": "2026-12-10",
   "title": "Daily Hob vom Donnerstag, 10.12.",
   "headline": "Wie viel steckt in einem Byte?",
-  "teaser": "6 Catches: Cloudflares CLI, eine Milliarde Verbindungen auf einem Laptop, Niantics Vega, Nano Banana 3, das Sysinternals-Update und eine Schrift aus einem Handschriftfoto.",
-  "intro": "Wie viel Arbeit passt in ein Kommando, wie viel Zustand in ein paar Bytes, wie viel Raum in eine Minute Video? Dazu kommen ein Bildmodell für gezielte Änderungen, eine neue Kommandozeilenversion für Windows-Diagnosen und ein Werkzeug, das aus Handschrift eine Schriftdatei macht. Sechs Funde, mit einem Blick darauf, was tatsächlich dokumentiert ist.",
+  "teaser": "8 Catches: Cloudflares CLI, eine Milliarde Verbindungen, Niantics Vega, Nano Banana 3, Sysinternals, Handfont, Elixirs Typbeweise und Appwrite 2.8.",
+  "intro": "Wie viel Arbeit passt in ein Kommando, wie viel Zustand in ein paar Bytes, wie viel Raum in eine Minute Video? Die Ausgabe geht vom Laptop-Experiment über neue Werkzeuge für Bildbearbeitung, Windows-Diagnose und Typografie bis zu zwei Fragen für Softwareteams: Was lässt sich am Typsystem beweisen, und worauf muss man achten, wenn ein Server seine ersten neuen Worker bekommt?",
   "hero": "hero.jpg",
   "heroAlt": "Eine Reihe gestapelter Würfel schrumpft zu einem dichten Punktraster, ein dünner Draht verbindet sie mit einem kleinen Terminalfenster und einem durchscheinenden Geländeblock, auf hellem Papier mit Gelb und Mint.",
   "heroCaption": "Illustration: KI-generiert für Daily Hob",
-  "notes": "Stand: 10. Dezember 2026, 15:33 Uhr Berlin. Sechs recherchierte Catches. Keine eigene Installation, Messung, Bild- oder Schrifterzeugung. Zahlen und Produktfähigkeiten stammen von den Autoren oder Herstellern. Keine Fremdbilder übernommen.",
+  "notes": "Stand: 10. Dezember 2026, 19:33 Uhr Berlin. Acht recherchierte Catches. Keine eigene Installation, Migration, Messung, Bild- oder Schrifterzeugung. Zahlen und Produktfähigkeiten stammen von den Autoren oder Herstellern. Keine Fremdbilder übernommen.",
   "sections": [
     {
       "category": "Dev-Tools · Cloud",
@@ -68,6 +68,26 @@
       "url": "https://handfont.hughparry.com/",
       "cta": "Beispiele und Ablauf ansehen",
       "source": "Handfont, Projektseite und Funktionsbeschreibung, abgerufen am 10.12.2026. Keine eigene Schrift erzeugt."
+    },
+    {
+      "category": "Informatik · Typsysteme",
+      "short": "Elixirs Typbeweise",
+      "title": "Elixir prüft 150 Gesetze seines Typsystems mit Lean",
+      "body": "Der Elixir-Entwickler José Valim beschreibt, wie das Team 150 Regeln für die Implementierung von Typoperationen bewiesen hat. Dabei geht es etwa darum, dass die Vereinigung zweier Typen in beiden Reihenfolgen dasselbe ergibt. Andere Regeln betreffen Zugriffe auf Maps und Tupel. Das Open-Source-Werkzeug Lynx übersetzt den Erlang- und Elixir-Code samt Regeln in Lean, sodass die Beweise an der tatsächlichen Implementierung ansetzen.",
+      "takeaway": "Tests suchen nach Gegenbeispielen. Ein formaler Beweis deckt alle Fälle ab, die in der jeweiligen Regel und im zugrunde gelegten Modell definiert sind. Valim zufolge fand das Team Fehler, die bei den vorangegangenen Tests nicht aufgefallen waren. Die Korrekturen stecken im Release-Kandidaten 1.21.0-rc.0. Das ist kein Beweis dafür, dass der gesamte Typchecker fehlerfrei ist: Die Beweise decken nur die formulierten Regeln ab und setzen eine korrekte Übersetzung voraus.",
+      "url": "https://dashbit.co/blog/formal-verification-of-elixir-set-theoretic-types",
+      "cta": "Den Projektbericht und die Beweise ansehen",
+      "source": "José Valim, Dashbit, 10.12.2026; offizielle Release-Notizen zu Elixir 1.21.0-rc.0. Beweise nicht selbst ausgeführt."
+    },
+    {
+      "category": "Open Source · Self-Hosting",
+      "short": "Appwrite 2.8",
+      "title": "Appwrite 2.8 bringt erste Rust-Worker auf eigene Server",
+      "body": "Appwrite hat Version 2.8 für selbst gehostete Installationen angekündigt. Zwei neue Rust-Worker übernehmen den Mailversand und die Protokolle von Funktionsausführungen. Der restliche Server wird in diesem Release nicht durch Rust ersetzt. Hinzu kommen unter anderem Alarmierung, KI-Reviews für Pull Requests und Videokodierung für Streams auf der eigenen Infrastruktur.",
+      "takeaway": "Wer eine eigene Installation betreibt, sollte vor dem Upgrade die Änderungen bei passwortloser Anmeldung, erlaubten Origins und Mehrfaktor-Anmeldung prüfen. Für selbst gepflegte Deployment-Konfigurationen sind außerdem die beiden neuen Worker-Container relevant. Wie viel Speicher der Wechsel im eigenen Setup spart, geht aus den Herstellerangaben allein nicht hervor.",
+      "url": "https://appwrite.io/changelog/entry/2026-12-10",
+      "cta": "Ankündigung und verlinkte Upgrade-Hinweise lesen",
+      "source": "Appwrite-Changelog, 10.12.2026, und GitHub-Release 2.8.0. Keine Installation, Migration oder Messung."
     }
   ]
 }
