@@ -2,12 +2,12 @@
   "date": "2026-12-11",
   "title": "Daily Hob vom Freitag, 11.12.",
   "headline": "Was muss die Engine wirklich laden?",
-  "teaser": "2 Catches: Godot 4.8 lädt Texturen nach Bedarf, und ein Versuch zeigt, wann WebAssembly komplexen Schriftsatz beschleunigt.",
-  "intro": "Eine hochauflösende Textur muss nicht immer komplett im Grafikspeicher liegen. Und ein Layout für eine komplexe Schrift muss nicht aus einer langen Liste fest verdrahteter Regeln bestehen. Zwei Funde darüber, wann sich der Aufwand für einen anderen Rechenweg lohnt.",
+  "teaser": "4 Catches: experimentelles Textur-Streaming in Godot, WebAssembly im Schriftsatz, Cloudflares Inferenz-Engine Infire und ein Update für Firefox Profiler.",
+  "intro": "Eine hochauflösende Textur muss nicht immer komplett im Grafikspeicher liegen. Ein komplexes Schriftlayout kann man direkt berechnen, statt jede mögliche Position vorab festzulegen. Dazu kommen zwei Werkzeuge für den Blick unter die Haube: Cloudflare öffnet den Code einer Inferenz-Engine, Firefox erleichtert das Teilen von Performance-Aufnahmen.",
   "hero": "hero.jpg",
   "heroAlt": "Feine schwarze Linien zeigen einen Würfel in Bewegung und eine sich verjüngende Spur auf hellem Papier mit gelben und mintfarbenen Akzenten.",
   "heroCaption": "Illustration: KI-generiert für Daily Hob",
-  "notes": "Stand: 11. Dezember 2026, 11:33 Uhr Berlin. Zwei recherchierte Catches. Keine eigene Installation oder Messung. Keine Fremdbilder übernommen.",
+  "notes": "Stand: 11. Dezember 2026, 15:35 Uhr Berlin. Vier recherchierte Catches. Keine eigene Installation, Messung oder Profiler-Aufnahme. Keine Fremdbilder übernommen.",
   "sections": [
     {
       "category": "Open Source · Spieleentwicklung",
@@ -28,6 +28,26 @@
       "url": "https://simoncozens.github.io/wasm-performance/",
       "cta": "Messreihen und Schriftbeispiele ansehen",
       "source": "Simon Cozens, WASM Shaper Performance, 08.12.2026, am 11.12. diskutiert; Harfrust, Pull Request 731. Messwerte des Autors, nicht nachgemessen."
+    },
+    {
+      "category": "KI · Open Source",
+      "short": "Infire",
+      "title": "Cloudflare veröffentlicht seine Rust-Engine Infire als Referenz",
+      "body": "Cloudflare hat den Code von Infire unter Apache 2.0 veröffentlicht. Die Engine lädt Sprachmodelle auf GPUs, bündelt Anfragen und verwaltet den Zwischenspeicher für bereits verarbeitete Tokens. Das Team hat damit unter anderem untersucht, was passiert, wenn verschiedene Server den Prompt einlesen und die Antwort erzeugen.",
+      "takeaway": "Interessant ist der Code für alle, die verstehen wollen, wo beim Betrieb eines Sprachmodells Wartezeit und Speicherbedarf entstehen. Cloudflare beschreibt Infire ausdrücklich als Forschungsprojekt und Referenz, nicht als fertige Engine für den Produktivbetrieb. Die Ergebnisse aus dem eigenen Testaufbau lassen sich nicht pauschal auf andere Modelle und Hardware übertragen.",
+      "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+      "cta": "Technischen Bericht und Repository ansehen",
+      "source": "Cloudflare, 11.12.2026, und Infire-Repository. Keine eigenen Benchmarks."
+    },
+    {
+      "category": "Dev-Tools · Web",
+      "short": "Firefox Profiler",
+      "title": "Firefox Profiler kann beim Teilen ausgewählte Quelldateien mitgeben",
+      "body": "Die neue Version des Firefox Profilers passt besser auf schmale Bildschirme. Diagramme und Zeitauswahl lassen sich per Touch bedienen. Bei formatiertem JavaScript zeigt die Ansicht nun die Position im Originalcode. Wer ein Profil teilt, kann auf Wunsch ausgewählte Quelldateien mitgeben.",
+      "takeaway": "So kann jemand einen langsamen Abschnitt untersuchen, auch wenn die passende Datei nicht ohne Weiteres verfügbar ist. Die Quellcode-Option ist laut Projekt standardmäßig aus. Gerade bei internen Anwendungen lohnt es sich, die Auswahl vor dem Teilen zu prüfen.",
+      "url": "https://discourse.mozilla.org/t/firefox-profiler-deployment-december-11-2026/150740",
+      "cta": "Änderungen im Projektforum lesen",
+      "source": "Mozilla Firefox Tooling, 11.12.2026; Implementierung im Profiler-Projekt, Pull Request 6404. Nicht selbst getestet."
     }
   ]
 }
