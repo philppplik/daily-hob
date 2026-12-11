@@ -2,12 +2,12 @@
   "date": "2026-12-11",
   "title": "Daily Hob vom Freitag, 11.12.",
   "headline": "Was muss die Engine wirklich laden?",
-  "teaser": "4 Catches: experimentelles Textur-Streaming in Godot, WebAssembly im Schriftsatz, Cloudflares Inferenz-Engine Infire und ein Update für Firefox Profiler.",
-  "intro": "Eine hochauflösende Textur muss nicht immer komplett im Grafikspeicher liegen. Ein komplexes Schriftlayout kann man direkt berechnen, statt jede mögliche Position vorab festzulegen. Dazu kommen zwei Werkzeuge für den Blick unter die Haube: Cloudflare öffnet den Code einer Inferenz-Engine, Firefox erleichtert das Teilen von Performance-Aufnahmen.",
+  "teaser": "6 Catches: Godot, WebAssembly im Schriftsatz, Infire, Firefox Profiler, das RISC-V-Normverfahren und getrennte Commit-Identitäten in GitHub Desktop.",
+  "intro": "Eine hochauflösende Textur muss nicht immer komplett im Grafikspeicher liegen. Ein komplexes Schriftlayout kann man berechnen, statt jede Position vorab festzulegen. Vier weitere Funde führen vom Innenleben einer KI-Engine über Performance-Aufnahmen bis zur Normung von Prozessorbefehlen und zur richtigen E-Mail-Adresse im Git-Commit.",
   "hero": "hero.jpg",
   "heroAlt": "Feine schwarze Linien zeigen einen Würfel in Bewegung und eine sich verjüngende Spur auf hellem Papier mit gelben und mintfarbenen Akzenten.",
   "heroCaption": "Illustration: KI-generiert für Daily Hob",
-  "notes": "Stand: 11. Dezember 2026, 15:35 Uhr Berlin. Vier recherchierte Catches. Keine eigene Installation, Messung oder Profiler-Aufnahme. Keine Fremdbilder übernommen.",
+  "notes": "Stand: 11. Dezember 2026, 19:35 Uhr Berlin. Sechs recherchierte Catches. Keine eigene Installation, Messung oder Profiler-Aufnahme. Keine Fremdbilder übernommen.",
   "sections": [
     {
       "category": "Open Source · Spieleentwicklung",
@@ -48,6 +48,26 @@
       "url": "https://discourse.mozilla.org/t/firefox-profiler-deployment-december-11-2026/150740",
       "cta": "Änderungen im Projektforum lesen",
       "source": "Mozilla Firefox Tooling, 11.12.2026; Implementierung im Profiler-Projekt, Pull Request 6404. Nicht selbst getestet."
+    },
+    {
+      "category": "Informatik · Prozessoren",
+      "short": "RISC-V bei ISO",
+      "title": "RISC-V meldet Zustimmung zu zwei internationalen Standards",
+      "body": "RISC-V International teilte am 11. Dezember mit, dass das gemeinsame IT-Normungskomitee von ISO und IEC beiden Bänden des RISC-V-Handbuchs zugestimmt hat. Der erste beschreibt die Befehle für normale Programme. Der zweite beschreibt die privilegierte Architektur, die unter anderem für Betriebssysteme eine Rolle spielt. Vorgesehen sind die Nummern ISO/IEC 26791-1 und 26791-2.",
+      "takeaway": "Die Ankündigung betrifft die Spezifikation, nicht die Zertifizierung einzelner Chips. Die Handbücher waren bereits frei verfügbar. Die ISO-Katalogseiten kennzeichnen beide Teile zum Zeitpunkt der Prüfung noch als Entwürfe nach Ende der Abstimmung. Die Zustimmung ist gemeldet, die Veröffentlichung der endgültigen Texte steht noch aus.",
+      "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
+      "cta": "Ankündigung zur Abstimmung lesen",
+      "source": "RISC-V International, 11.12.2026; ISO-Katalog zu DIS 26791-1 und DIS 26791-2, am selben Tag geprüft."
+    },
+    {
+      "category": "Dev-Tools · Git",
+      "short": "GitHub Desktop 4.0",
+      "title": "GitHub Desktop kann private und berufliche Commit-Identitäten trennen",
+      "body": "Seit GitHub Desktop 4.0 lassen sich Name und E-Mail für Commits je Konto hinterlegen. Wer in der App sowohl mit einem privaten als auch mit einem beruflichen Konto angemeldet ist, kann damit in jedem Repository die Identität des zugewiesenen Kontos verwenden. Die Version wurde am 10. Dezember angekündigt.",
+      "takeaway": "Die Anmeldung zum Push und die E-Mail im Commit sind zwei verschiedene Dinge. Laut Dokumentation muss die getrennte Identität in den Git-Einstellungen aktiviert werden. Andere Git-Anwendungen übernehmen diese Identitäten nur auf Wunsch. Das Update ändert keine bereits vorhandenen Commits.",
+      "url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
+      "cta": "Änderungen im GitHub-Changelog lesen",
+      "source": "GitHub-Changelog, 10.12.2026; GitHub Docs zu mehreren Desktop-Konten. Nicht selbst installiert."
     }
   ]
 }
