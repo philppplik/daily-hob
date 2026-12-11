@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-11",
+  "title": "Daily Hob vom Freitag, 11.12.",
+  "headline": "Was muss die Engine wirklich laden?",
+  "teaser": "2 Catches: Godot 4.8 lädt Texturen nach Bedarf, und ein Versuch zeigt, wann WebAssembly komplexen Schriftsatz beschleunigt.",
+  "intro": "Eine hochauflösende Textur muss nicht immer komplett im Grafikspeicher liegen. Und ein Layout für eine komplexe Schrift muss nicht aus einer langen Liste fest verdrahteter Regeln bestehen. Zwei Funde darüber, wann sich der Aufwand für einen anderen Rechenweg lohnt.",
+  "hero": "hero.jpg",
+  "heroAlt": "Feine schwarze Linien zeigen einen Würfel in Bewegung und eine sich verjüngende Spur auf hellem Papier mit gelben und mintfarbenen Akzenten.",
+  "heroCaption": "Illustration: KI-generiert für Daily Hob",
+  "notes": "Stand: 11. Dezember 2026, 11:33 Uhr Berlin. Zwei recherchierte Catches. Keine eigene Installation oder Messung. Keine Fremdbilder übernommen.",
+  "sections": [
+    {
+      "category": "Open Source · Spieleentwicklung",
+      "short": "Godot 4.8",
+      "title": "Godot 4.8 bringt Bewegungsspuren und experimentelles Textur-Streaming",
+      "body": "Die stabile Version der freien Spiele-Engine erschien am 10. Dezember. Mit dem neuen Knoten Trail3D können Entwickler Bewegungsspuren für Effekte wie Feuerbälle oder Schwerthiebe anlegen. Außerdem kann Godot bei 3D-Texturen die tatsächlich benötigten Auflösungsstufen in den Grafikspeicher laden und während des Spiels nachladen oder freigeben.",
+      "takeaway": "Textur-Streaming ist vor allem für große 3D-Szenen interessant, die an die Grenzen des Grafikspeichers kommen. Laut Dokumentation ist die Funktion experimentell, muss eingeschaltet werden und setzt Forward+ oder den Mobile-Renderer voraus. Der Compatibility-Renderer profitiert davon nicht. Das ist ein Werkzeug für ein konkretes Speicherproblem, kein pauschaler Geschwindigkeitsgewinn.",
+      "url": "https://godotengine.org/releases/4.8/",
+      "cta": "Release und technische Details ansehen",
+      "source": "Godot Engine, Release-Übersicht, Downloadarchiv (10.12.2026) und 4.8-Dokumentation zu Textur-Streaming. Nicht selbst getestet."
+    },
+    {
+      "category": "Design · Typografie",
+      "short": "WebAssembly im Schriftsatz",
+      "title": "Wann WebAssembly einer Schrift beim Layout hilft",
+      "body": "Der Schriftentwickler Simon Cozens hat am 8. Dezember Messungen dazu veröffentlicht, wie viel Zeit ein WebAssembly-Modul beim Schriftsatz kostet. In seinem Leertest hatte allein der Wechsel in das Modul einen messbaren Preis. In Harfrust fiel dieser Preis zunächst besonders hoch aus, weil das Modul für jeden Durchlauf neu eingerichtet wurde. Das Projekt hat inzwischen eine Änderung übernommen, die die Instanz zwischenspeichert.",
+      "takeaway": "Der interessante Fall ist komplexer Schriftsatz. Für eine Duployan-Schrift lag Cozens’ WebAssembly-Variante in seinem Versuch deutlich vor der OpenType-Variante. Das heißt nicht, dass WebAssembly für jede Schrift schneller ist. Der Vergleich zeigt, warum sich für manche Schriften direkt berechnete Positionen lohnen können, während sich bei einfachen Fällen schon der Aufruf des Moduls bemerkbar macht.",
+      "url": "https://simoncozens.github.io/wasm-performance/",
+      "cta": "Messreihen und Schriftbeispiele ansehen",
+      "source": "Simon Cozens, WASM Shaper Performance, 08.12.2026, am 11.12. diskutiert; Harfrust, Pull Request 731. Messwerte des Autors, nicht nachgemessen."
+    }
+  ]
+}
