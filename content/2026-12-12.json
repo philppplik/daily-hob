@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-12",
+  "title": "Daily Hob vom Samstag, 12.12.",
+  "headline": "Was im Hintergrund Arbeit spart",
+  "teaser": "2 Catches: KDE bündelt Kopiervorgänge, und ein Praxisartikel zeigt, wie Datenstrukturen wachsen können, ohne ihren Platz zu wechseln.",
+  "intro": "Beim Kopieren vieler Dateien zählt die Arbeit pro Datei. Beim Wachsen einer Datenstruktur zählt, ob sie dafür umziehen muss. Zwei Funde zeigen, wie Bibliotheken und Betriebssysteme diese Kosten senken können.",
+  "hero": "hero.jpg",
+  "heroAlt": "Feine schwarze Linien verzweigen sich zu kleinen geometrischen Formen auf hellem Papier mit gelben und mintfarbenen Akzenten.",
+  "heroCaption": "Illustration: KI-generiert für Daily Hob",
+  "notes": "Stand: 12. Dezember 2026, 11:32 Uhr Berlin. Zwei recherchierte Catches. Kein eigener Test, keine Messung, keine Fremdbilder.",
+  "sections": [
+    {
+      "category": "Open Source · Desktop",
+      "short": "KDE Frameworks 6.33",
+      "title": "KDE bündelt Kopiervorgänge und überarbeitet die Warteschlange der Dateisuche",
+      "body": "KDE hat Frameworks 6.33 am 11. Dezember veröffentlicht. Die Dateibibliothek KIO kann Kopiervorgänge auf FAT-, exFAT- und NTFS-Datenträgern bündeln. Baloo, der Dateiindexer, vermeidet laut Änderungsliste quadratisch wachsenden Aufwand beim Hinzufügen und Aktualisieren von Einträgen in seiner Warteschlange.",
+      "takeaway": "Das betrifft zwei unterschiedliche Aufgaben: Dateien kopieren und Änderungen für die Suche erfassen. Beide können bei vielen Dateien auf einmal ins Gewicht fallen. Aus dem Changelog lässt sich aber keine feste Zeitersparnis für einen bestimmten Rechner oder Datenträger ablesen.",
+      "url": "https://kde.org/announcements/frameworks/6/6.33.0/",
+      "cta": "Änderungen bei KIO und Baloo lesen",
+      "source": "KDE Community, 11.12.2026, und Linuxiac, 12.12.2026. Keine eigenen Benchmarks."
+    },
+    {
+      "category": "Informatik · Betriebssysteme",
+      "short": "Virtueller Speicher",
+      "title": "Wie eine Datenstruktur wachsen kann, ohne umzuziehen",
+      "body": "Im achten Teil seiner Reihe über Speicherverwaltung zeigt gingerBill, wie man zuerst einen zusammenhängenden Bereich im virtuellen Adressraum reserviert und Speicher erst stückweise nutzbar macht. So kann etwa ein Arena-Allocator wachsen, ohne dass bereits vergebene Adressen wechseln oder der alte Inhalt in einen größeren Puffer kopiert werden muss.",
+      "takeaway": "Reservierter Adressraum ist nicht dasselbe wie belegter Arbeitsspeicher. Die Trennung ist nützlich, wenn viele Teile eines Programms bereits Zeiger in den Puffer halten. Der erste Zugriff auf eine Seite kann trotzdem Arbeit fürs Betriebssystem auslösen. Der Artikel erklärt die Grenzen und zeigt Varianten für verschiedene Betriebssysteme, kein allgemeines Rezept für schnellere Programme.",
+      "url": "https://www.gingerbill.org/article/2026/12/11/memory-allocation-strategies-008/",
+      "cta": "Praxisbeispiele zur Speicherverwaltung lesen",
+      "source": "gingerBill, Virtual Memory in Practice, 11.12.2026; am 12.12. auf Hacker News diskutiert. Beispiele nicht ausgeführt."
+    }
+  ]
+}
