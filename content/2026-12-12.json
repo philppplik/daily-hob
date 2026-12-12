@@ -2,12 +2,12 @@
   "date": "2026-12-12",
   "title": "Daily Hob vom Samstag, 12.12.",
   "headline": "Was im Hintergrund Arbeit spart",
-  "teaser": "2 Catches: KDE bündelt Kopiervorgänge, und ein Praxisartikel zeigt, wie Datenstrukturen wachsen können, ohne ihren Platz zu wechseln.",
-  "intro": "Beim Kopieren vieler Dateien zählt die Arbeit pro Datei. Beim Wachsen einer Datenstruktur zählt, ob sie dafür umziehen muss. Zwei Funde zeigen, wie Bibliotheken und Betriebssysteme diese Kosten senken können.",
+  "teaser": "4 Catches: KDE bündelt Kopiervorgänge, virtueller Speicher spart Kopien, uv belegt die Herkunft von Paketen und Epic ändert die Unreal-Lizenz.",
+  "intro": "Was kostet eine Kopie, und wann lässt sie sich sparen? KDE geht das bei Dateien an, ein Praxisartikel beim Wachsen von Datenstrukturen. Dazu kommen zwei Funde zur Weitergabe von Software: ein Herkunftsnachweis für Python-Pakete und neue Regeln für den Unreal-Quellcode.",
   "hero": "hero.jpg",
   "heroAlt": "Feine schwarze Linien verzweigen sich zu kleinen geometrischen Formen auf hellem Papier mit gelben und mintfarbenen Akzenten.",
   "heroCaption": "Illustration: KI-generiert für Daily Hob",
-  "notes": "Stand: 12. Dezember 2026, 11:32 Uhr Berlin. Zwei recherchierte Catches. Kein eigener Test, keine Messung, keine Fremdbilder.",
+  "notes": "Stand: 12. Dezember 2026, 15:33 Uhr Berlin. Vier recherchierte Catches. Keine eigenen Tests, Messungen oder Signaturprüfungen; keine Fremdbilder.",
   "sections": [
     {
       "category": "Open Source · Desktop",
@@ -28,6 +28,26 @@
       "url": "https://www.gingerbill.org/article/2026/12/11/memory-allocation-strategies-008/",
       "cta": "Praxisbeispiele zur Speicherverwaltung lesen",
       "source": "gingerBill, Virtual Memory in Practice, 11.12.2026; am 12.12. auf Hacker News diskutiert. Beispiele nicht ausgeführt."
+    },
+    {
+      "category": "Dev-Tools · Python",
+      "short": "uv und PyPI",
+      "title": "uv kann beim Hochladen auf PyPI die Herkunft eines Pakets belegen",
+      "body": "Seit Version 0.13.14 kann uv beim Veröffentlichen eines Python-Pakets über Trusted Publishing einen signierten Herkunftsnachweis erzeugen und mit hochladen. Dazu muss die Vorschaufunktion für PyPI-Attestierungen aktiviert sein. Der Nachweis bindet die konkrete Paketdatei über ihren kryptografischen Hash an die Identität des veröffentlichenden Workflows.",
+      "takeaway": "Damit lässt sich prüfen, ob ein bestimmtes Paket über den erwarteten Trusted Publisher veröffentlicht wurde. Der Nachweis sagt nichts darüber aus, ob der enthaltene Code fehlerfrei ist. Die Funktion ist in diesem Release noch eine Vorschau, keine neue Pflicht für PyPI-Pakete.",
+      "url": "https://github.com/astral-sh/uv/releases/tag/0.13.14",
+      "cta": "Release und Vorschaufunktion ansehen",
+      "source": "Astral, uv 0.13.14, 10.12.2026; PyPI-Dokumentation zu Attestierungen; am 12.12. im Paketmanagement-Rückblick aufgegriffen. Keine Veröffentlichung oder Signaturprüfung durchgeführt."
+    },
+    {
+      "category": "Spieleentwicklung · Lizenz",
+      "short": "Unreal Engine 5.9",
+      "title": "Epic ändert die Regeln zur Weitergabe des Unreal-Quellcodes",
+      "body": "Mit Unreal Engine 5.9 hat Epic am 10. Dezember die Lizenz geändert. Laut Epics Änderungsübersicht darf der lizenzierte Quellcode an beliebige Empfänger weitergegeben werden, wenn die Vereinbarung beiliegt. Die Release-Ankündigung nennt ausdrücklich auch modifizierte Versionen des Quellcodes.",
+      "takeaway": "Das ist keine Freigabe unter einer Open-Source-Lizenz. Für weitergegebene Engine-Produkte nennt Epic eigene Bedingungen, und die Vereinbarung ändert auch Regeln für Abonnements und Lizenzgebühren. Wer einen Fork veröffentlichen will, sollte den vollständigen Lizenztext für den eigenen Fall lesen.",
+      "url": "https://www.unrealengine.com/eula-change-log/unreal",
+      "cta": "Epics Änderungsübersicht lesen",
+      "source": "Epic Games, EULA-Änderung 23 und Release-Ankündigung vom 10.12.2026, am 12.12. erneut aufgegriffen. Keine Rechtsberatung."
     }
   ]
 }
