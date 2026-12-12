@@ -2,12 +2,12 @@
   "date": "2026-12-12",
   "title": "Daily Hob vom Samstag, 12.12.",
   "headline": "Was im Hintergrund Arbeit spart",
-  "teaser": "4 Catches: KDE bündelt Kopiervorgänge, virtueller Speicher spart Kopien, uv belegt die Herkunft von Paketen und Epic ändert die Unreal-Lizenz.",
-  "intro": "Was kostet eine Kopie, und wann lässt sie sich sparen? KDE geht das bei Dateien an, ein Praxisartikel beim Wachsen von Datenstrukturen. Dazu kommen zwei Funde zur Weitergabe von Software: ein Herkunftsnachweis für Python-Pakete und neue Regeln für den Unreal-Quellcode.",
+  "teaser": "6 Catches: KDE, virtueller Speicher, uv und PyPI, die Unreal-Lizenz, der Redis-kompatible Server NameoKV und der neue Name für jank.",
+  "intro": "Was kostet eine Kopie, und wann lässt sie sich sparen? KDE geht das bei Dateien an, ein Praxisartikel beim Wachsen von Datenstrukturen. Außerdem geht es um Herkunftsnachweise für Python-Pakete, neue Regeln für den Unreal-Quellcode, einen Redis-kompatiblen Server und den Namenswechsel eines Clojure-Dialekts.",
   "hero": "hero.jpg",
   "heroAlt": "Feine schwarze Linien verzweigen sich zu kleinen geometrischen Formen auf hellem Papier mit gelben und mintfarbenen Akzenten.",
   "heroCaption": "Illustration: KI-generiert für Daily Hob",
-  "notes": "Stand: 12. Dezember 2026, 15:33 Uhr Berlin. Vier recherchierte Catches. Keine eigenen Tests, Messungen oder Signaturprüfungen; keine Fremdbilder.",
+  "notes": "Stand: 12. Dezember 2026, 19:32 Uhr Berlin. Sechs recherchierte Catches. Keine eigenen Tests, Messungen oder Signaturprüfungen; keine Fremdbilder.",
   "sections": [
     {
       "category": "Open Source · Desktop",
@@ -48,6 +48,26 @@
       "url": "https://www.unrealengine.com/eula-change-log/unreal",
       "cta": "Epics Änderungsübersicht lesen",
       "source": "Epic Games, EULA-Änderung 23 und Release-Ankündigung vom 10.12.2026, am 12.12. erneut aufgegriffen. Keine Rechtsberatung."
+    },
+    {
+      "category": "Open Source · Datenbanken",
+      "short": "NameoKV",
+      "title": "NameoKV verteilt Redis-Anfragen auf mehrere CPU-Kerne",
+      "body": "NameOcean hat den in Rust geschriebenen Schlüssel-Wert-Server NameoKV auf Hacker News vorgestellt. Er spricht das Redis-Protokoll und hat getrennte Sperren für Teilbereiche der Datenbank. So können Befehle für unterschiedliche Schlüssel parallel laufen. Das Projekt veröffentlicht den Code unter der BSD-3-Clause-Lizenz.",
+      "takeaway": "Wer das Projekt ausprobiert, sollte zuerst nachsehen, welche Redis-Befehle der eigene Client braucht. Die Kompatibilität ist nicht vollständig: Unter anderem fehlt laut Projekt die Replikation. Die Entwickler stufen Version 0.1 als frühe Entwicklung ein und raten vom Produktiveinsatz ab.",
+      "url": "https://github.com/NameOcean/nameokv",
+      "cta": "Projektstatus und Kompatibilität ansehen",
+      "source": "NameOcean, Repository und Projektseite; Show HN am 12.12.2026. Nicht selbst installiert oder gemessen."
+    },
+    {
+      "category": "Open Source · Sprachen",
+      "short": "ClojureNative",
+      "title": "Der native Clojure-Dialekt jank bekommt einen neuen Namen",
+      "body": "Projektgründer Jeaye Wilkerson hat am 11. Dezember angekündigt, dass jank vor der geplanten Beta in ClojureNative umbenannt wird. Der Wechsel soll mehrere Wochen dauern. Das Paket soll künftig clojurenative heißen, der Kommandozeilenbefehl und die Dateiendung werden zu cljn.",
+      "takeaway": "Wer jank bereits nutzt, muss laut Ankündigung nicht alles sofort umstellen. Der bisherige Befehl, die Dateiendung .jank und die bisherige Kennung für dialektspezifischen Code sollen übergangsweise weiter funktionieren. Die Ankündigung beschreibt den Umstieg, sie meldet noch keine fertige Beta.",
+      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+      "cta": "Ankündigung und Migrationsplan lesen",
+      "source": "Jeaye Wilkerson, Projektblog, 11.12.2026; Ankündigung in der Entwickler-Community aufgegriffen. Keine eigene Installation."
     }
   ]
 }
