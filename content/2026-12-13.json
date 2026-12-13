@@ -2,12 +2,12 @@
   "date": "2026-12-13",
   "title": "Daily Hob vom Sonntag, 13.12.",
   "headline": "Installieren im Web, prüfen beim Kompilieren",
-  "teaser": "4 Catches: Installationsknöpfe für Web-Apps, Speicherprüfungen für C und C++, lokale KI-Songs und Nokias 60-KB-Klangbank.",
-  "intro": "Web-Apps bekommen in Edge und Chrome einen Installationsknopf auf ihrer eigenen Seite. Ein junger Clang-Fork prüft den Umgang mit Speicher. Dazu kommen zwei sehr unterschiedliche Audiofunde: ACE Music erzeugt ganze Songs auf dem eigenen Rechner, und Nokias alte Klangbank kam mit rund 60 Kilobyte aus.",
+  "teaser": "6 Catches: Web Install API, Safe C, lokale KI-Songs, Nokias 60-KB-Klangbank, FastFlowLM auf Linux und ein UI-Kit mit Gummiknöpfen.",
+  "intro": "Ein Installationsknopf für Web-Apps und ein Clang-Fork für Speicherprüfungen machen den Anfang. Danach geht es um lokale KI-Songs und Nokias alte 60-Kilobyte-Klangbank. Zum Schluss kommen eine Vorschau für AMD-GPU-Inferenz unter Linux und ein UI-Kit, dessen Knöpfe sich wie Gummi ziehen lassen.",
   "hero": "hero.jpg",
   "heroAlt": "Dünne schwarze Linien und geometrische Formen auf hellem Papier mit gelben und mintfarbenen Akzenten.",
   "heroCaption": "Illustration: KI-generiert für Daily Hob",
-  "notes": "Stand: 13. Dezember 2026, 15:33 Uhr Berlin. Vier recherchierte Catches; keine eigenen Browser-, Compiler- oder Modelltests, keine Fremdbilder.",
+  "notes": "Stand: 13. Dezember 2026, 19:32 Uhr Berlin. Sechs recherchierte Catches. Keine eigenen Tests, Benchmarks oder Installationen; keine Fremdbilder.",
   "sections": [
     {
       "category": "Webentwicklung · Browser",
@@ -48,6 +48,26 @@
       "url": "https://www.mattmontag.com/music/nokia-chippy-soundbank",
       "cta": "Klangbank und Hörbeispiele ansehen",
       "source": "Matt Montag, 12.12.2026 laut Artikeldatum; am 13.12. auf Hacker News aufgegriffen. Größen und Sample-Zahlen aus seiner Analyse."
+    },
+    {
+      "category": "KI · Lokale Inferenz",
+      "title": "FastFlowLM bringt eine GPU-Vorschau auf Linux",
+      "short": "FastFlowLM",
+      "body": "FastFlowLM 1.0.16 macht das bisher auf Windows beschränkte GPU-Backend oga-hipep auch unter Linux verfügbar. Die Vorschau setzt unter Linux einen Build aus dem Quellcode mit aktiviertem Backend voraus. HIP und hipBLASLt kommen aus der Distribution; beim ersten Start mit einem passenden Modell lädt FastFlowLM den restlichen Backend-Baustein nach.",
+      "takeaway": "Für Linux nennt das Projekt bisher zwei getestete Qwen-Modelle. Wer lokale Inferenz auf AMD-Hardware ausprobieren will, hat damit einen neuen Weg, aber noch keine Zusage für alle Modelle oder Rechner.",
+      "url": "https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.16",
+      "cta": "Release und Linux-Voraussetzungen lesen",
+      "source": "ROCm, Release vom 12.12.2026; am 13.12. von Phoronix aufgegriffen. Keine eigene Installation oder Messung."
+    },
+    {
+      "category": "Design · Web-Komponenten",
+      "title": "Nakama UI macht aus Knöpfen dehnbares Gummi",
+      "short": "Nakama UI",
+      "body": "Nakama UI ist ein UI-Kit im Piraten-Manga-Look. Ein Knopf zieht sich beim Ziehen zum Zeiger und schnellt zurück; ein normaler Klick bleibt ein normaler Klick. Dazu kommen ein Kompass als Ladeanzeige, ein Steuerrad als Schieberegler und eine Papieranzeige, die beim Verbrauch abbrennt.",
+      "takeaway": "Das Kit bringt seine Gestaltung und Interaktionen in einer CSS- und einer JavaScript-Datei mit. Farben und Schriften lassen sich über CSS-Variablen ändern. Für eine produktive Oberfläche lohnt sich eine eigene Prüfung mit Tastatur, Screenreader und reduzierter Bewegung.",
+      "url": "https://nakama.level09.com/",
+      "cta": "Komponenten und Demo ansehen",
+      "source": "Level09, Projektseite und Repository; am 12.12.2026 auf Show HN vorgestellt. Keine eigene Integrations- oder Barrierefreiheitsprüfung."
     }
   ]
 }
