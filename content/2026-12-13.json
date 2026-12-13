@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-13",
+  "title": "Daily Hob vom Sonntag, 13.12.",
+  "headline": "Installieren im Web, prüfen beim Kompilieren",
+  "teaser": "2 Catches: Chromium macht Web-Apps direkt auf der Seite installierbar, und Safe C prüft eine Teilmenge von C und C++ beim Kompilieren.",
+  "intro": "Web-Apps können in Edge und Chrome einen Installationsknopf auf ihrer eigenen Seite anbieten. Ein noch junges Clang-Projekt setzt an einer ganz anderen Stelle an: Es prüft beim Kompilieren, ob neuer C- oder C++-Code feste Regeln für den Umgang mit Speicher einhält.",
+  "hero": "hero.jpg",
+  "heroAlt": "Dünne schwarze Linien und geometrische Formen auf hellem Papier mit gelben und mintfarbenen Akzenten.",
+  "heroCaption": "Illustration: KI-generiert für Daily Hob",
+  "notes": "Stand: 13. Dezember 2026, 11:33 Uhr Berlin. Zwei recherchierte Catches; keine eigenen Browser- oder Compiler-Tests, keine Fremdbilder.",
+  "sections": [
+    {
+      "category": "Webentwicklung · Browser",
+      "title": "Web-Apps bekommen einen Installationsknopf auf der eigenen Seite",
+      "short": "Web Install API",
+      "body": "Laut Microsoft ist die Web Install API ab Version 158 in Edge und Chrome standardmäßig verfügbar. Web-Apps können mit einem HTML-Element einen Installationsknopf in ihre Oberfläche setzen, statt auf das Browsermenü zu verweisen. Auch App-Kataloge können damit die Installation einer anderen Web-App anbieten. Die Bestätigung übernimmt der Browser; ein Klick installiert nichts heimlich.",
+      "takeaway": "Wer eine installierbare Web-App baut, kann die Funktion dort anbieten, wo Nutzer sie brauchen. Ein normaler Link oder Installationshinweis bleibt als Fallback sinnvoll, weil nicht jeder Browser die API unterstützt.",
+      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+      "cta": "Ankündigung und Beispiele lesen",
+      "source": "Microsoft Edge Blog, 10.12.2026; am 13.12. auf der Hacker-News-Übersicht diskutiert. Keine eigene Prüfung der Browser-Kompatibilität."
+    },
+    {
+      "category": "Open Source · Compiler",
+      "title": "Ein Clang-Fork prüft Speicherregeln für C und C++",
+      "short": "Safe C",
+      "body": "Safe C und Safe C++ sind zwei Modi eines Clang-Forks, der nur eine prüfbare Teilmenge der Sprachen akzeptiert. Der C-Modus nutzt Anmerkungen zu Besitz und Pufferlängen. Der C++-Modus beschränkt unter anderem rohe Zeigeroperationen und prüft die Lebensdauer von Referenzen. Geprüfte und ungeprüfte Dateien lassen sich laut Projekt gemeinsam linken.",
+      "takeaway": "Das macht einen Versuch mit einzelnen Dateien denkbar, ohne gleich den normalen Build zu ersetzen. Die Prüfung deckt aber weder ungeprüften Altcode noch ausdrücklich ausgenommene Blöcke ab. Das Projekt steht noch in der Alpha.",
+      "url": "https://safe-c-project.github.io/",
+      "cta": "Projekt und Grenzen ansehen",
+      "source": "Safe C Project, Projektseite und Repository; am 13.12. auf Hacker News diskutiert. Keine eigenen Compiler-Tests."
+    }
+  ]
+}
