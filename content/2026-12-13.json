@@ -2,12 +2,12 @@
   "date": "2026-12-13",
   "title": "Daily Hob vom Sonntag, 13.12.",
   "headline": "Installieren im Web, prüfen beim Kompilieren",
-  "teaser": "2 Catches: Chromium macht Web-Apps direkt auf der Seite installierbar, und Safe C prüft eine Teilmenge von C und C++ beim Kompilieren.",
-  "intro": "Web-Apps können in Edge und Chrome einen Installationsknopf auf ihrer eigenen Seite anbieten. Ein noch junges Clang-Projekt setzt an einer ganz anderen Stelle an: Es prüft beim Kompilieren, ob neuer C- oder C++-Code feste Regeln für den Umgang mit Speicher einhält.",
+  "teaser": "4 Catches: Installationsknöpfe für Web-Apps, Speicherprüfungen für C und C++, lokale KI-Songs und Nokias 60-KB-Klangbank.",
+  "intro": "Web-Apps bekommen in Edge und Chrome einen Installationsknopf auf ihrer eigenen Seite. Ein junger Clang-Fork prüft den Umgang mit Speicher. Dazu kommen zwei sehr unterschiedliche Audiofunde: ACE Music erzeugt ganze Songs auf dem eigenen Rechner, und Nokias alte Klangbank kam mit rund 60 Kilobyte aus.",
   "hero": "hero.jpg",
   "heroAlt": "Dünne schwarze Linien und geometrische Formen auf hellem Papier mit gelben und mintfarbenen Akzenten.",
   "heroCaption": "Illustration: KI-generiert für Daily Hob",
-  "notes": "Stand: 13. Dezember 2026, 11:33 Uhr Berlin. Zwei recherchierte Catches; keine eigenen Browser- oder Compiler-Tests, keine Fremdbilder.",
+  "notes": "Stand: 13. Dezember 2026, 15:33 Uhr Berlin. Vier recherchierte Catches; keine eigenen Browser-, Compiler- oder Modelltests, keine Fremdbilder.",
   "sections": [
     {
       "category": "Webentwicklung · Browser",
@@ -28,6 +28,26 @@
       "url": "https://safe-c-project.github.io/",
       "cta": "Projekt und Grenzen ansehen",
       "source": "Safe C Project, Projektseite und Repository; am 13.12. auf Hacker News diskutiert. Keine eigenen Compiler-Tests."
+    },
+    {
+      "category": "KI · Audio",
+      "title": "ACE Music V1 Flash erzeugt ganze Songs lokal",
+      "short": "ACE Music",
+      "body": "ACE Music V1 Flash erzeugt aus einer Beschreibung und optionalen Liedtexten Instrumentalstücke oder Songs mit Gesang. Laut Projekt sind bis zu zehn Minuten in Stereo möglich. Die Oberfläche und das Kommandozeilenprogramm laden nach der Einrichtung die benötigten Modelle herunter; die Generierung läuft dann auf dem eigenen Rechner.",
+      "takeaway": "Wer es ausprobieren will, sollte die Hardware-Tabelle prüfen: Das Projekt nennt rund 13 GB Speicherplatz und passende GPU-Konfigurationen ab 8 GB Grafikspeicher. Der Code steht unter Apache 2.0, für die Modellgewichte gilt eine eigene Community-Lizenz.",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "cta": "Projekt, Hardware und Lizenz ansehen",
+      "source": "ACE Music, Repository und Hugging-Face-Modellkarte; App-Release v0.1.2 und Hacker-News-Diskussion am 13.12.2026. Keine eigene Installation oder Hörprobe."
+    },
+    {
+      "category": "Wildcard · Audiotechnik",
+      "title": "Wie Nokia 128 MIDI-Instrumente in 60 Kilobyte unterbrachte",
+      "short": "Nokia Chippy",
+      "body": "Matt Montag hat die Klangbank des Nokia 3510 zerlegt. Im ursprünglichen komprimierten Format brauchte Chippy rund 60 Kilobyte. In der untersuchten SoundFont-Fassung reichen 42 kurze Mono-Samples für alle 128 General-MIDI-Instrumente und zusätzliche Schlagzeugklänge. Tonhöhe, Filter und Lautstärkeverläufe machen aus denselben Samples verschiedene Instrumente.",
+      "takeaway": "Die kurzen Schleifen mussten nicht wie ein ganzes Instrument klingen. Beim Klavier steckte mehr Speicher im Anschlag; danach lief eine kurze Wellenform in Schleife weiter. Der Artikel macht das mit Wellenformen und Hörbeispielen nachvollziehbar.",
+      "url": "https://www.mattmontag.com/music/nokia-chippy-soundbank",
+      "cta": "Klangbank und Hörbeispiele ansehen",
+      "source": "Matt Montag, 12.12.2026 laut Artikeldatum; am 13.12. auf Hacker News aufgegriffen. Größen und Sample-Zahlen aus seiner Analyse."
     }
   ]
 }
